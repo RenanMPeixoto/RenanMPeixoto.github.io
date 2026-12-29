@@ -132,7 +132,7 @@
     exp2_b2:
       'Delivered data-driven advisory services mapping risk profiles, portfolios, and financial goals.',
 
-    exp3_period: 'Jul 2019 – May 2024 (4 yrs 10 mos)',
+    exp3_period: 'Jul 2019 – May 2024',
     exp3_role: 'Relationship Analyst (CX Ops)',
     exp3_b1:
       'Extracted and processed <strong>Salesforce CRM</strong> datasets to build <strong>KPI, NPS, CSAT, and SLA</strong> dashboards.',
