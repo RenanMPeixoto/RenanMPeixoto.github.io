@@ -924,3 +924,75 @@ button {
     padding: 22px;
   }
 }
+
+/* Single-card project row & real chart evidence */
+.projects-grid.single {
+  grid-template-columns: 1fr;
+}
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.case-figure-preview {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.case-figure-preview:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.case-figure-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.case-figure-caption {
+  display: block;
+  padding: 8px 12px;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.modal-charts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.modal-chart-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+
+.modal-chart-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.modal-chart-card figcaption {
+  padding: 8px 12px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
